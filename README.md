@@ -77,7 +77,9 @@ reach_me: saunakmitra.bhu.stcomp@gmail.com /+91-9330522155
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SaunakMitra&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaunakMitra&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SaunakMitra/SaunakMitra/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+</p>
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
 </p>
