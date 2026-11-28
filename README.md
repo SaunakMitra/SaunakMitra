@@ -17,13 +17,20 @@
 ### 👨‍💻 About Me
 
 ```yaml
-name: YOUR_FULL_NAME
-role: YOUR_JOB_TITLE
-location: YOUR_CITY, COUNTRY
-current_focus: YOUR_CURRENT_PROJECT
-learning: TECHNOLOGIES_YOU_ARE_LEARNING
+name: Saunak Mitra
+role: Business Analyst/Junior Data Scientist/AI Engineer
+location: Bangalore, India
+current_focus: US Healthcare commercial analytics,Heathcare Insurance domain
+learning: Programming: Python (NumPy, Pandas, Scikit-learn, Keras), SQL, R, LaTeX
+Machine Learning & AI: Feature Engineering, Training and Evaluation, Hyperparameter Tuning, Deep Learning, NLP,
+RAG, LangChain, Generative AI, Anomaly Detection, DBSCAN Clustering
+Cloud & Tools: AWS (S3, Redshift), Snowflake, Microsoft Office, Advanced Excel, JIRA
+Statistics: Hypothesis Testing, Statistical Modeling, Predictive Modeling, Financial and Credit Risk Analysis
+Automation: Replit, Bolt, Claude, Google Antigravity
+Domain: Field Force Effectiveness, Territory Optimization, Call Planning, Health-Insurance Claims
+Professional Skills: Stakeholder Communication, Data Storytelling, Cross-Functional Collaboration
 open_to: Collaborations, Open Source, Full-time Opportunities
-reach_me: YOUR_EMAIL@example.com
+reach_me: saunakmitra.bhu.stcomp@gmail.com /+91-9330522155
 ```
 
 ### 🧰 Tools & Technologies
