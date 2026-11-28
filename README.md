@@ -21,14 +21,28 @@ name: Saunak Mitra
 role: Business Analyst/Junior Data Scientist/AI Engineer
 location: Bangalore, India
 current_focus: US Healthcare commercial analytics,Heathcare Insurance domain
-learning: Programming: Python (NumPy, Pandas, Scikit-learn, Keras), SQL, R, LaTeX
-Machine Learning & AI: Feature Engineering, Training and Evaluation, Hyperparameter Tuning, Deep Learning, NLP,
-RAG, LangChain, Generative AI, Anomaly Detection, DBSCAN Clustering
-Cloud & Tools: AWS (S3, Redshift), Snowflake, Microsoft Office, Advanced Excel, JIRA
-Statistics: Hypothesis Testing, Statistical Modeling, Predictive Modeling, Financial and Credit Risk Analysis
-Automation: Replit, Bolt, Claude, Google Antigravity
-Domain: Field Force Effectiveness, Territory Optimization, Call Planning, Health-Insurance Claims
-Professional Skills: Stakeholder Communication, Data Storytelling, Cross-Functional Collaboration
+learning:
+  programming:
+    - Python (NumPy, Pandas, Scikit-learn, Keras)
+    - SQL, R, LaTeX
+  ml_and_ai:
+    - Feature Engineering, Training & Evaluation, Hyperparameter Tuning
+    - Deep Learning, NLP, Generative AI, RAG, LangChain
+    - Anomaly Detection, DBSCAN Clustering
+  cloud_and_tools:
+    - AWS (S3, Redshift), Snowflake
+    - Microsoft Office, Advanced Excel, JIRA
+  statistics:
+    - Hypothesis Testing, Statistical Modeling, Predictive Modeling
+    - Financial & Credit Risk Analysis
+  automation:
+    - Replit, Bolt, Claude, Google Antigravity
+  domain:
+    - Field Force Effectiveness, Territory Optimization, Call Planning
+    - Health-Insurance Claims
+  professional_skills:
+    - Stakeholder Communication, Data Storytelling
+    - Cross-Functional Collaboration
 open_to: Collaborations, Open Source, Full-time Opportunities
 reach_me: saunakmitra.bhu.stcomp@gmail.com /+91-9330522155
 ```
@@ -36,9 +50,23 @@ reach_me: saunakmitra.bhu.stcomp@gmail.com /+91-9330522155
 ### 🧰 Tools & Technologies
 
 <p align="left">
+  <!-- Programming & Data Science -->
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="45" height="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg" alt="Keras" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" alt="R" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rstudio/rstudio-original.svg" alt="RStudio" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" alt="SQL" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" alt="LaTeX" width="45" height="45" />
+
+  <!-- Cloud, AI & Tools -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="45" height="45" />
+  <img src="https://cdn.simpleicons.org/snowflake/29B5E8" alt="Snowflake" width="45" height="45" />
+  <img src="https://cdn.simpleicons.org/langchain/1C3C3C" alt="LangChain" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" alt="JIRA" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/replit/replit-original.svg" alt="Replit" width="45" height="45" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="45" height="45" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="45" height="45" />
 </p>
@@ -46,8 +74,8 @@ reach_me: saunakmitra.bhu.stcomp@gmail.com /+91-9330522155
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SaunakMitra&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaunakMitra&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
