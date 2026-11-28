@@ -62,7 +62,7 @@ reach_me: saunakmitra.bhu.stcomp@gmail.com /+91-9330522155
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" alt="LaTeX" width="45" height="45" />
 
   <!-- Cloud, AI & Tools -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="45" height="45" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS" width="45" height="45" />
   <img src="https://cdn.simpleicons.org/snowflake/29B5E8" alt="Snowflake" width="45" height="45" />
   <img src="https://cdn.simpleicons.org/langchain/1C3C3C" alt="LangChain" width="45" height="45" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" alt="JIRA" width="45" height="45" />
