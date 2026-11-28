@@ -20,7 +20,7 @@
 name: Saunak Mitra
 role: Business Analyst/Junior Data Scientist/AI Engineer
 location: Bangalore, India
-current_focus: US Healthcare commercial analytics,Heathcare Insurance domain
+current_focus: US Healthcare commercial analytics,Healthcare Insurance domain
 learning:
   programming:
     - Python (NumPy, Pandas, Scikit-learn, Keras)
